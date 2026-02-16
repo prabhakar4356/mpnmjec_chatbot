@@ -1,0 +1,8 @@
+
+venv/
+__pycache__/
+.env
+chatbot_model.h5
+classes.pkl
+words.pkl
+.DS_Store

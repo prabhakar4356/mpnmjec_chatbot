@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Official AI Assistant for M.P.Nachimuthu M.Jaganathan Engineering College (MPNMJEC). Get instant answers about courses, admissions, and facilities.">
+    <title>EduBot | MPNMJEC AI Assistant</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Link Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+
+    <div class="container">
+        <header>
+            <div class="header-main">
+                <div class="logo">
+                    <img src="logo.png" alt="MPNMJEC Logo" onerror="this.src='https://via.placeholder.com/44?text=EDU'">
+                    <span>EduBot</span>
+                </div>
+                <div class="status">
+                    <span class="dot"></span> Online
+                </div>
+            </div>
+            <div class="college-info">
+                <h1>M.P.Nachimuthu M.Jaganathan Engineering College</h1>
+                <p>Chennimalai, Erode - 638112</p>
+            </div>
+        </header>
+
+        <main id="chat-box">
+            <!-- Initial Welcome Message -->
+            <div class="message bot-message">
+                <div class="text">
+                    <strong>Welcome to MPNMJEC!</strong> 👋<br>
+                    I'm EduBot, your dedicated AI Assistant. How can I help you today?
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="quick-menu" id="quick-menu">
+                <button class="menu-item" onclick="sendQuickMessage('What UG courses are offered?')">🎓 UG
+                    Courses</button>
+                <button class="menu-item" onclick="sendQuickMessage('List of PG courses')">📚 PG Courses</button>
+                <button class="menu-item" onclick="sendQuickMessage('How to reach the college?')">📍 Location</button>
+                <button class="menu-item" onclick="sendQuickMessage('Who is the founder?')">👤 Founder</button>
+                <button class="menu-item" onclick="sendQuickMessage('Hostel facilities')">🏠 Hostel</button>
+                <button class="menu-item" onclick="sendQuickMessage('Admission contact details')">📞 Contact</button>
+            </div>
+
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Ask about MPNMJEC..." autocomplete="off">
+                <button id="send-btn" aria-label="Send Message">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
